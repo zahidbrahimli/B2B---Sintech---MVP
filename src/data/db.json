@@ -1,0 +1,365 @@
+{
+  "dishes": [
+    {
+      "name": "Margherita Pizza",
+      "price": 12.99,
+      "ingredients": [
+        "Tomato Sauce",
+        "Mozzarella",
+        "Basil"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=800&auto=format&fit=crop&q=60",
+      "videoUrl": "https://www.youtube.com/watch?v=fqkH_xbeDmc",
+      "id": "1"
+    },
+    {
+      "id": "3",
+      "name": "Caesar Salad",
+      "price": 9.75,
+      "ingredients": [
+        "Romaine Lettuce",
+        "Croutons",
+        "Parmesan Cheese",
+        "Caesar Dressing"
+      ],
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Fish"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+      "videoUrl": "https://www.youtube.com/watch?v=bpVfDpSpqMk"
+    },
+    {
+      "id": "4",
+      "name": "Grilled Salmon",
+      "price": 18.25,
+      "ingredients": [
+        "Salmon Fillet",
+        "Asparagus",
+        "Lemon",
+        "Herbs"
+      ],
+      "allergens": [
+        "Fish"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop&q=60",
+      "videoUrl": "https://www.youtube.com/watch?v=n7SJ2hOgqOc"
+    },
+    {
+      "id": "6",
+      "name": "Tavuk Döner Sandviç",
+      "price": 7.99,
+      "ingredients": [
+        "Chicken Döner",
+        "Bread",
+        "Lettuce",
+        "Tomato",
+        "Onion",
+        "Yogurt Sauce"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+      "videoUrl": "https://www.youtube.com/watch?v=JC9bydB0zMw"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "items": [
+        {
+          "id": 1,
+          "name": "Margherita Pizza",
+          "quantity": 1,
+          "price": 12.99
+        },
+        {
+          "id": 3,
+          "name": "Caesar Salad",
+          "quantity": 2,
+          "price": 9.75
+        }
+      ],
+      "total": 32.49,
+      "status": "Pending",
+      "timestamp": "2023-10-27T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "items": [
+        {
+          "id": 2,
+          "name": "Spaghetti Carbonara",
+          "quantity": 1,
+          "price": 15.5
+        }
+      ],
+      "total": 15.5,
+      "status": "In Progress",
+      "timestamp": "2023-10-27T10:05:00Z"
+    },
+    {
+      "id": "d07a",
+      "items": [
+        {
+          "id": "3",
+          "name": "Caesar Salad",
+          "price": 9.75,
+          "ingredients": [
+            "Romaine Lettuce",
+            "Croutons",
+            "Parmesan Cheese",
+            "Caesar Dressing"
+          ],
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Fish"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=bpVfDpSpqMk",
+          "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "10",
+      "total": 9.75,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:25:11.786Z"
+    },
+    {
+      "id": "7fe4",
+      "items": [],
+      "table": "7",
+      "total": 0,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:25:16.777Z"
+    },
+    {
+      "id": "d4b9",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "price": 12.99,
+          "ingredients": [
+            "Tomato Sauce",
+            "Mozzarella",
+            "Basil"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=fqkH_xbeDmc",
+          "id": "1",
+          "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Caesar Salad",
+          "price": 9.75,
+          "ingredients": [
+            "Romaine Lettuce",
+            "Croutons",
+            "Parmesan Cheese",
+            "Caesar Dressing"
+          ],
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Fish"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=bpVfDpSpqMk",
+          "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "4",
+      "total": 22.740000000000002,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:25:25.889Z"
+    },
+    {
+      "id": "ef49",
+      "items": [
+        {
+          "id": "3",
+          "name": "Caesar Salad",
+          "price": 9.75,
+          "ingredients": [
+            "Romaine Lettuce",
+            "Croutons",
+            "Parmesan Cheese",
+            "Caesar Dressing"
+          ],
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Fish"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=bpVfDpSpqMk",
+          "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "3",
+      "total": 9.75,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:26:37.074Z"
+    },
+    {
+      "id": "bb5f",
+      "items": [
+        {
+          "id": "4",
+          "name": "Grilled Salmon",
+          "price": 18.25,
+          "ingredients": [
+            "Salmon Fillet",
+            "Asparagus",
+            "Lemon",
+            "Herbs"
+          ],
+          "allergens": [
+            "Fish"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=n7SJ2hOgqOc",
+          "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "3",
+      "total": 18.25,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:46:45.753Z",
+      "paymentMethod": "split",
+      "splitCount": 6,
+      "groupId": "3g5yb2bz2i7"
+    },
+    {
+      "id": "d1d3",
+      "items": [
+        {
+          "id": "6",
+          "name": "Tavuk Döner Sandviç",
+          "price": 7.99,
+          "ingredients": [
+            "Chicken Döner",
+            "Bread",
+            "Lettuce",
+            "Tomato",
+            "Onion",
+            "Yogurt Sauce"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=JC9bydB0zMw",
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "2",
+      "total": 7.99,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:47:45.930Z",
+      "paymentMethod": "split",
+      "splitCount": 3,
+      "groupId": "n4vzr12owuf"
+    },
+    {
+      "id": "fbbe",
+      "items": [
+        {
+          "id": "6",
+          "name": "Tavuk Döner Sandviç",
+          "price": 7.99,
+          "ingredients": [
+            "Chicken Döner",
+            "Bread",
+            "Lettuce",
+            "Tomato",
+            "Onion",
+            "Yogurt Sauce"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=JC9bydB0zMw",
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "2",
+      "total": 7.99,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:48:03.035Z",
+      "paymentMethod": "split",
+      "splitCount": 3,
+      "groupId": "44cvdu9gd5"
+    },
+    {
+      "id": "89bc",
+      "items": [
+        {
+          "id": "6",
+          "name": "Tavuk Döner Sandviç",
+          "price": 7.99,
+          "ingredients": [
+            "Chicken Döner",
+            "Bread",
+            "Lettuce",
+            "Tomato",
+            "Onion",
+            "Yogurt Sauce"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=JC9bydB0zMw",
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "2",
+      "total": 7.99,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:49:32.692Z",
+      "paymentMethod": "split",
+      "splitCount": 3,
+      "groupId": "ai41hjzl1im"
+    },
+    {
+      "id": "29ac",
+      "items": [
+        {
+          "id": "6",
+          "name": "Tavuk Döner Sandviç",
+          "price": 7.99,
+          "ingredients": [
+            "Chicken Döner",
+            "Bread",
+            "Lettuce",
+            "Tomato",
+            "Onion",
+            "Yogurt Sauce"
+          ],
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "videoUrl": "https://www.youtube.com/watch?v=JC9bydB0zMw",
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60",
+          "comment": "",
+          "quantity": 1
+        }
+      ],
+      "table": "3",
+      "total": 7.99,
+      "status": "In Progress",
+      "timestamp": "2025-12-23T12:51:33.290Z",
+      "paymentMethod": "split",
+      "splitCount": 2,
+      "groupId": "5pdh3mwumu8"
+    }
+  ]
+}
